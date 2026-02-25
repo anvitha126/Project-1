@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Completeness Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Text Completeness Validation</h1>
+
+    <h2>Objectives</h2>
+    <ul>
+        <li>No missing lines</li>
+        <li>No truncated words</li>
+        <li>Correct paragraph structure</li>
+    </ul>
+
+    <h2>Validation Methods</h2>
+    <ul>
+        <li>Compare with ground truth text</li>
+        <li>Levenshtein Distance</li>
+        <li>Precision, Recall, F1-Score</li>
+    </ul>
+
+    <a href="index.html">Back to Home</a>
+</body>
+</html>

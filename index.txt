@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Week 1 - OCR Pipeline & Data Preparation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Week 1: OCR Pipeline & Data Preparation</h1>
+
+    <h2>Goal</h2>
+    <p>Build a robust OCR pipeline and establish OCR testing & validation framework.</p>
+
+    <h2>Tasks</h2>
+    <ul>
+        <li><a href="unit-tests.html">Unit Tests for OCR</a></li>
+        <li><a href="low-quality-tests.html">Test Low-Quality Scans</a></li>
+        <li><a href="text-validation.html">Validate Text Completeness</a></li>
+        <li><a href="test-script.html">Create Test Script</a></li>
+    </ul>
+</body>
+</html>
